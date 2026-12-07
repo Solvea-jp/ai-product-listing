@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#203b30">
+<meta name="description" content="克里斯用日版和北美版电饭煲做例子，带你用 AI 筛款、核证、对货。附可复制的提示词和上架核对表。">
+<meta property="og:title" content="用 AI 辅助出海选品和上架 · 克里斯">
+<meta property="og:image" content="https://solvea-jp.github.io/ai-product-listing/cover.jpg">
+<title>用 AI 辅助出海选品和上架 · 克里斯</title>
+<style>
+:root{color-scheme:light;--ink:#203b30;--paper:#f7f0df;--panel:#fffbf1;--accent:#a4402b;--line:#d8cfbb}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+main,header,footer{width:min(1040px,calc(100% - 40px));margin:auto}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:24px 0;border-bottom:1px solid var(--line)}
+header span{font-weight:750}
+a{color:inherit;text-underline-offset:4px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 290px;align-items:center;gap:clamp(26px,7vw,88px);padding:clamp(28px,6vw,70px) 0}
+h1,h2{line-height:1.16;margin:0;font-family:"Songti SC","Noto Serif CJK SC","Microsoft YaHei",serif}
+h1{font-size:clamp(40px,6vw,73px);font-weight:800;letter-spacing:-.045em}
+h2{font-size:clamp(27px,4vw,37px)}
+.intro{font-size:clamp(17px,2.2vw,21px);max-width:32em;margin:24px 0 26px}
+video{display:block;width:100%;aspect-ratio:9/16;background:#173125;border-radius:15px;box-shadow:0 10px 24px #203b3026}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
+.action,button{display:inline-block;border:1px solid var(--ink);border-radius:6px;padding:9px 15px;background:var(--ink);color:#fff8e7;font:inherit;font-weight:690;text-decoration:none;cursor:pointer}
+main>section+section{border-top:1px solid var(--line);padding:32px 0}
+.steps{list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.steps li{padding:17px 18px;background:var(--panel);border-top:2px solid var(--accent)}
+.steps strong{font-size:22px}
+.steps p{margin:6px 0 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:clamp(14px,3vw,24px);font:inherit}
+footer{border-top:1px solid var(--line);padding:22px 0 35px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+@media(max-width:680px){header{padding:15px 0}.hero{grid-template-columns:1fr;gap:26px}.hero video{width:min(100%,320px);margin:auto}.steps{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><span>碳基同事克里斯</span><a href="#template">获取模板</a></header>
+<main>
+<section class="hero">
+<div>
+<h1>用 AI 辅助出海<br>选品和上架</h1>
+<p class="intro">日版电饭煲能直接在美国卖吗？用 45 秒看一遍怎么对照官方资料、比较型号，再核对店铺和仓库发的货。</p>
+<div class="actions"><a class="action" href="#template">查看提示词和核对表</a><a href="video.mp4" download>下载成片</a></div>
+</div>
+<video controls playsinline preload="metadata" poster="cover.jpg" aria-label="日版电饭煲，能直接在美国卖吗"><source src="video.mp4" type="video/mp4">浏览器可以通过上面的链接下载视频。</video>
+</section>
+<section aria-labelledby="method">
+<h2 id="method">筛款、核证、对货</h2>
+<ol class="steps">
+<li><strong>筛款</strong><p>把候选型号、说明书和目标市场商品页交给 AI，先找会影响使用、上架和售后的差异。</p></li>
+<li><strong>核证</strong><p>请 AI 每条贴原文和出处。点回原文确认型号和版本，资料缺失就标「待核实」。</p></li>
+<li><strong>对货</strong><p>上架前，确认商品页、店铺 SKU 绑定的库存、仓库实际发货都对应同一款实物。</p></li>
+</ol>
+</section>
+<section id="template" aria-labelledby="prompt-heading">
+<h2 id="prompt-heading">可复制的 AI 提示词</h2>
+<pre id="prompt">我准备在【国家／地区】的【平台】卖【品类】。
+候选型号是【列出型号和版本】，手上现有库存是【写铭牌或外箱型号】。
+我附上了【说明书】【目标市场商品页】【平台类目要求】和【仓库或供应商资料】。
+
+请按完整型号做一张对照表。先比较会影响使用、上架或售后的项目。
+每行写清：型号和版本｜核对项｜原文｜链接或文件名及页码｜对上架的影响｜下一步。
+只用资料里有依据的信息。资料少了、冲突了或型号对不上，就写「待核实」并指出缺什么。
+请把「已查项目通过，可以继续核对」和「暂缓」的型号列出来，说明理由。
+最后列一张人工清单，要我确认商品页、店铺 SKU 绑定的库存和仓库实物型号是否对应。</pre>
+<div class="actions"><button id="copy" type="button">复制提示词</button><a href="checklist.csv" download>下载上架核对表（CSV）</a><a href="guide.md" download>下载完整方法</a><span id="feedback" role="status"></span></div>
+</section>
+<section aria-labelledby="sources">
+<h2 id="sources">案例来源</h2>
+<p>日版 NW-FA10 为 100V，仅供日本国内使用。北美版 NW-JEC10 标注 120V。本例给 AI 的资料里，北美版售后仍待核实。</p>
+<div class="actions"><a href="https://www.zojirushi.co.jp/toiawase/TR_PDF/NWFA.pdf#page=22">象印日版说明书</a><a href="https://store.zojirushi.com/products/nwjec">象印美国官网商品页</a></div>
+</section>
+</main>
+<footer>碳基同事克里斯</footer>
+<script>
+const promptText = document.getElementById('prompt');
+const feedback = document.getElementById('feedback');
+document.getElementById('copy').addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText(promptText.textContent);
+    feedback.textContent = '已复制';
+  } catch {
+    const selection = window.getSelection();
+    const range = document.createRange();
+    range.selectNodeContents(promptText);
+    selection.removeAllRanges();
+    selection.addRange(range);
+    feedback.textContent = '已选中，请手动复制';
+  }
+});
+</script>
+</body>
+</html>
